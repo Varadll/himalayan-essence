@@ -185,7 +185,6 @@ export const deliveryMenu: MenuData = {
           isGlutenFree: true,
           isChefRecommended: true,
           spiceLevel: 1,
-          image: "/images/butter-chicken-featured.jpg",
         },
         {
           id: "chicken-tikka-masala",
