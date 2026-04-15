@@ -6,7 +6,7 @@ import Link from "next/link";
 import { ShoppingBag, Star, Leaf, Wheat, Info } from "lucide-react";
 import { MenuTabs } from "@/components/menu/MenuTabs";
 import { MenuCategory } from "@/components/menu/MenuCategory";
-import { deliveryMenu, type MenuType } from "@/data/menu";
+import { deliveryMenu, dineInMenu, type MenuType } from "@/data/menu";
 import { ALLERGEN_NOTICE } from "@/constants";
 
 export default function MenuPage() {
@@ -99,24 +99,24 @@ export default function MenuPage() {
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.4 }}
-            className="text-center py-20"
+            className="space-y-16"
           >
-            <div className="w-20 h-20 mx-auto mb-6 rounded-full bg-gold/10 flex items-center justify-center">
-              <Leaf size={36} className="text-gold" />
+            {/* Category quick nav */}
+            <div className="flex flex-wrap justify-center gap-2 mb-4">
+              {dineInMenu.categories.map((cat) => (
+                <a
+                  key={cat.id}
+                  href={`#${cat.slug}`}
+                  className="px-3 py-1.5 text-xs font-medium text-text-muted hover:text-gold bg-dark-light/50 hover:bg-gold/10 border border-primary-light/10 hover:border-gold/20 rounded-full transition-all"
+                >
+                  {cat.name}
+                </a>
+              ))}
             </div>
-            <h2 className="font-heading text-3xl font-bold text-cream mb-4">
-              Dine-In Menu <span className="text-gold">Coming Soon</span>
-            </h2>
-            <p className="text-text-muted max-w-md mx-auto mb-8">
-              Our exclusive dine-in menu is being carefully crafted by Chef
-              Rajesh. Stay tuned for a curated fine-dining experience.
-            </p>
-            <Link
-              href="/reservations"
-              className="inline-flex items-center gap-2 bg-gold hover:bg-gold-light text-dark font-semibold px-6 py-3 rounded-lg transition-colors"
-            >
-              Reserve a Table
-            </Link>
+
+            {dineInMenu.categories.map((category) => (
+              <MenuCategory key={category.id} category={category} />
+            ))}
           </motion.div>
         )}
 

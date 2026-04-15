@@ -77,21 +77,6 @@ export function FeaturedDishes() {
                 <span className="font-heading text-2xl font-bold text-gold">
                   &euro;{dish.price.toFixed(2)}
                 </span>
-                {/* Spice level dots */}
-                {dish.spiceLevel > 0 && (
-                  <div className="flex gap-1">
-                    {Array.from({ length: 3 }).map((_, i) => (
-                      <div
-                        key={i}
-                        className={`w-2 h-2 rounded-full ${
-                          i < dish.spiceLevel
-                            ? "bg-red-500"
-                            : "bg-primary-light/30"
-                        }`}
-                      />
-                    ))}
-                  </div>
-                )}
               </div>
             </motion.div>
           ))}

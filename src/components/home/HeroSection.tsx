@@ -12,15 +12,16 @@ export function HeroSection() {
       {/* Background Image */}
       <div className="absolute inset-0">
         <Image
-          src="/images/restaurant-exterior.jpg"
-          alt={`${RESTAURANT_NAME} - Restaurant Exterior`}
+          src="/images/butter-chicken-hero.jpg"
+          alt={`${RESTAURANT_NAME} - Signature Butter Chicken`}
           fill
-          className="object-cover"
+          className="object-cover object-center animate-hero-zoom"
           priority
-          quality={85}
           sizes="100vw"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-dark/80 via-dark/70 to-background" />
+        {/* Layered overlay: dark gradient + subtle gold vignette for warmth & legibility */}
+        <div className="absolute inset-0 bg-gradient-to-b from-dark/85 via-dark/75 to-background" />
+        <div className="absolute inset-0 bg-radial-vignette pointer-events-none" />
       </div>
 
       {/* Wave divider */}
