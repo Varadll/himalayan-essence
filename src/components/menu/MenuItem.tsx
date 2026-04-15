@@ -42,25 +42,6 @@ export function MenuItem({ item }: MenuItemProps) {
         <p className="text-text-muted text-sm leading-relaxed pr-4">
           {item.description}
         </p>
-
-        {/* Spice level */}
-        {item.spiceLevel > 0 && (
-          <div className="flex items-center gap-1.5 mt-2">
-            <span className="text-text-muted/60 text-xs">Spice:</span>
-            <div className="flex gap-0.5">
-              {Array.from({ length: 3 }).map((_, i) => (
-                <div
-                  key={i}
-                  className={`w-1.5 h-1.5 rounded-full ${
-                    i < item.spiceLevel
-                      ? "bg-red-500"
-                      : "bg-primary-light/30"
-                  }`}
-                />
-              ))}
-            </div>
-          </div>
-        )}
       </div>
 
       {/* Price */}
