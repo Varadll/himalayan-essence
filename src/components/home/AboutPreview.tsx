@@ -8,7 +8,7 @@ import { CHEF } from "@/constants";
 
 export function AboutPreview() {
   return (
-    <section className="py-24 bg-background">
+    <section className="py-24 bg-cream">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           {/* Text content */}
@@ -18,34 +18,34 @@ export function AboutPreview() {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
-            <span className="text-gold text-sm tracking-[0.2em] uppercase font-medium">
+            <span className="text-gold-dark text-sm tracking-[0.2em] uppercase font-medium">
               Our Story
             </span>
-            <h2 className="font-heading text-4xl sm:text-5xl font-bold text-cream mt-3 mb-6">
+            <h2 className="font-heading text-4xl sm:text-5xl font-bold text-dark mt-3 mb-6">
               A Taste of the{" "}
-              <span className="text-gold">Himalayas</span>
+              <span className="text-gold-dark">Himalayas</span>
             </h2>
-            <p className="text-text-muted leading-relaxed mb-6">
+            <p className="text-dark/75 leading-relaxed mb-6">
               Born from a deep love for the rich culinary traditions of the
               Himalayan region, Himalayan Essence brings you an authentic dining
               experience right here in Galway. Our recipes have been passed down
               through generations, each dish telling a story of the mountains,
               valleys, and vibrant cultures of India.
             </p>
-            <p className="text-text-muted leading-relaxed mb-4">
-              Led by <span className="text-cream font-medium">{CHEF.name}</span>,
+            <p className="text-dark/75 leading-relaxed mb-4">
+              Led by <span className="text-dark font-semibold">{CHEF.name}</span>,
               our kitchen combines traditional spices and time-honoured cooking
               techniques with a contemporary fine-dining style — creating
               memorable dishes that celebrate both tradition and global
               inspiration.
             </p>
-            <p className="text-text-muted leading-relaxed mb-8">
+            <p className="text-dark/75 leading-relaxed mb-8">
               From the first sizzle of our tandoor to the final garnish on your
               plate, we pour our heart and soul into every meal.
             </p>
             <Link
               href="/about"
-              className="group inline-flex items-center gap-2 text-gold hover:text-gold-light font-semibold transition-colors"
+              className="group inline-flex items-center gap-2 text-gold-dark hover:text-gold font-semibold transition-colors"
             >
               Read Our Full Story
               <ArrowRight
@@ -73,7 +73,7 @@ export function AboutPreview() {
               />
             </div>
             {/* Decorative border */}
-            <div className="absolute -bottom-4 -right-4 w-full h-full border-2 border-gold/20 rounded-2xl -z-10" />
+            <div className="absolute -bottom-4 -right-4 w-full h-full border-2 border-gold-dark/40 rounded-2xl -z-10" />
           </motion.div>
         </div>
       </div>
