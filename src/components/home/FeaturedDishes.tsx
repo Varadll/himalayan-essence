@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { Star, ArrowRight } from "lucide-react";
@@ -36,8 +37,24 @@ export function FeaturedDishes() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
-              className="group relative bg-dark/80 border border-primary-light/20 rounded-2xl p-6 hover:border-gold/30 transition-all duration-300"
+              className="group relative bg-dark/80 border border-primary-light/20 rounded-2xl overflow-hidden hover:border-gold/30 transition-all duration-300"
             >
+              {/* Optional dish image */}
+              {dish.image && (
+                <div className="relative w-full h-48 overflow-hidden">
+                  <Image
+                    src={dish.image}
+                    alt={dish.name}
+                    fill
+                    className="object-cover transition-transform duration-700 group-hover:scale-105"
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    loading="lazy"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-dark/60 via-transparent to-transparent" />
+                </div>
+              )}
+
+              <div className="p-6 relative">
               {/* Chef recommended badge */}
               <div className="absolute top-4 right-4">
                 <span className="inline-flex items-center gap-1 bg-gold/10 text-gold px-2.5 py-1 rounded-full text-xs font-medium">
@@ -92,6 +109,7 @@ export function FeaturedDishes() {
                     ))}
                   </div>
                 )}
+              </div>
               </div>
             </motion.div>
           ))}
