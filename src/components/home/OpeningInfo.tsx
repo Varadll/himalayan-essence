@@ -19,9 +19,9 @@ export function OpeningInfo() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5 }}
-            className="text-center p-8 rounded-2xl bg-dark-light/50 border border-primary-light/10"
+            className="text-center p-8 rounded-2xl bg-dark-light/80 border border-gold/20 hover:border-gold/40 transition-colors"
           >
-            <div className="w-14 h-14 mx-auto mb-5 rounded-xl bg-gold/10 flex items-center justify-center">
+            <div className="w-14 h-14 mx-auto mb-5 rounded-xl bg-gold/15 flex items-center justify-center">
               <MapPin size={28} className="text-gold" />
             </div>
             <h3 className="font-heading text-xl font-semibold text-cream mb-3">
@@ -42,9 +42,9 @@ export function OpeningInfo() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.1 }}
-            className="text-center p-8 rounded-2xl bg-dark-light/50 border border-primary-light/10"
+            className="text-center p-8 rounded-2xl bg-dark-light/80 border border-gold/20 hover:border-gold/40 transition-colors"
           >
-            <div className="w-14 h-14 mx-auto mb-5 rounded-xl bg-gold/10 flex items-center justify-center">
+            <div className="w-14 h-14 mx-auto mb-5 rounded-xl bg-gold/15 flex items-center justify-center">
               <Clock size={28} className="text-gold" />
             </div>
             <h3 className="font-heading text-xl font-semibold text-cream mb-3">
@@ -57,7 +57,7 @@ export function OpeningInfo() {
                   className="flex justify-between text-sm text-text-muted px-2"
                 >
                   <span>{item.day}</span>
-                  <span className="text-cream/80">{item.hours}</span>
+                  <span className="text-gold/80">{item.hours}</span>
                 </div>
               ))}
             </div>
@@ -69,9 +69,9 @@ export function OpeningInfo() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="text-center p-8 rounded-2xl bg-dark-light/50 border border-primary-light/10"
+            className="text-center p-8 rounded-2xl bg-dark-light/80 border border-gold/20 hover:border-gold/40 transition-colors"
           >
-            <div className="w-14 h-14 mx-auto mb-5 rounded-xl bg-gold/10 flex items-center justify-center">
+            <div className="w-14 h-14 mx-auto mb-5 rounded-xl bg-gold/15 flex items-center justify-center">
               <Car size={28} className="text-gold" />
             </div>
             <h3 className="font-heading text-xl font-semibold text-cream mb-3">
@@ -80,7 +80,7 @@ export function OpeningInfo() {
             <p className="text-text-muted text-sm leading-relaxed">
               {PARKING_INFO}
             </p>
-            <p className="text-text-muted/60 text-xs mt-3">
+            <p className="text-gold/40 text-xs mt-3">
               Convenient parking right at our doorstep
             </p>
           </motion.div>

@@ -6,7 +6,7 @@ import { ShoppingBag, CalendarDays } from "lucide-react";
 
 export function CTASection() {
   return (
-    <section className="py-24 bg-background">
+    <section className="py-24 bg-gradient-to-b from-[#1c1208] via-background to-background">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <motion.div
           initial={{ opacity: 0, y: 20 }}

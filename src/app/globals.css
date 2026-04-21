@@ -86,6 +86,14 @@ html {
   }
 }
 
+/* Warm amber shadow — Mistral-inspired golden-hour elevation for light cards */
+.shadow-warm {
+  box-shadow:
+    rgba(127, 99, 21, 0.10) 0px 4px 16px,
+    rgba(127, 99, 21, 0.07) 0px 16px 40px,
+    rgba(127, 99, 21, 0.04) 0px 32px 64px;
+}
+
 /* Radial gold vignette overlay used over hero food imagery */
 .bg-radial-vignette {
   background: radial-gradient(
